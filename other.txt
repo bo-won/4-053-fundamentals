@@ -1,3 +1,3 @@
-![Welcome photo](images/week.JPG)
+<!--![Welcome photo](images/week.JPG)-->
 - <span id="underline">On Monday 11/30:</span>  
     - Group progress review. Please have something to show the class--whether it's 50% of the letters or a working prototype of your tool.
