@@ -1,5 +1,5 @@
 ![Welcome photo](images/week13-1.jpg)
 - <span id="underline">Monday 12/7:</span>  
-    - [Documentation Checklist](https://docs.google.com/spreadsheets/d/1DETAV3eoUX_ETZqH0LdrAMu28CKOOXMVY-eWyl6jXyw/edit?usp=sharing)
-    - [Peer evaluation](https://docs.google.com/forms/d/e/1FAIpQLSf605f3TvfFCT0R--81Rvq6g9fralu5evj8_okdmTniInaJVQ/viewform?usp=dialog)
-    - [Subject evaluation survey](https://registrar.mit.edu/classes-grades-evaluations/subject-evaluation)
+    - [Documentation Checklist](https://docs.google.com/spreadsheets/d/1DETAV3eoUX_ETZqH0LdrAMu28CKOOXMVY-eWyl6jXyw/edit?usp=sharing) for install Thursday 12/10
+    - Please complete your [peer evaluation survey](https://docs.google.com/forms/d/e/1FAIpQLSf605f3TvfFCT0R--81Rvq6g9fralu5evj8_okdmTniInaJVQ/viewform?usp=dialog)
+    - Please complete the [course evaluation survey](https://registrar.mit.edu/classes-grades-evaluations/subject-evaluation)
