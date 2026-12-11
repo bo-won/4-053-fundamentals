@@ -69,8 +69,12 @@ h1 {
 }
 
 .banner {
-  margin: 0.75rem 0 0 0;
-  overflow-x: auto;          /* trackpad / touch swipe */
+  /* top: 0.75rem below header; bottom: -1.25rem cancels most of the
+     sections' 2rem top margin, leaving the same 0.75rem gap */
+  margin: 0.75rem 0 -1.25rem 0;
+  max-width: 100%;           /* never wider than the page */
+  overflow-x: auto;          /* trackpad / touch swipe, contained here */
+  overscroll-behavior-x: contain; /* swiping past the end won't trigger browser back */
   scrollbar-width: none;     /* hide scrollbar (Firefox) */
   cursor: grab;
 }
