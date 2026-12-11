@@ -68,6 +68,24 @@ h1 {
   text-decoration: underline;
 }
 
+.banner {
+  margin: 0.75rem 0 0 0;
+  overflow-x: auto;          /* trackpad / touch swipe */
+  scrollbar-width: none;     /* hide scrollbar (Firefox) */
+  cursor: grab;
+}
+.banner::-webkit-scrollbar { display: none; }
+.banner.dragging { cursor: grabbing; }
+
+.banner img {
+  display: block;
+  width: 200%;               /* show half the photo at a time */
+  max-width: none;
+  height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);

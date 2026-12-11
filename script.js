@@ -32,4 +32,24 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   document.querySelectorAll('.markdown[data-src]').forEach(renderMarkdownFromTxt);
+
+  // Drag to slide the banner photo
+  const banner = document.querySelector('.banner');
+  if (banner) {
+    let startX = 0, startScroll = 0;
+    banner.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse') return;   // touch uses native swipe
+      startX = e.clientX;
+      startScroll = banner.scrollLeft;
+      banner.classList.add('dragging');
+      banner.setPointerCapture(e.pointerId);
+    });
+    banner.addEventListener('pointermove', (e) => {
+      if (!banner.classList.contains('dragging')) return;
+      banner.scrollLeft = startScroll - (e.clientX - startX);
+    });
+    const stop = () => banner.classList.remove('dragging');
+    banner.addEventListener('pointerup', stop);
+    banner.addEventListener('pointercancel', stop);
+  }
 });
